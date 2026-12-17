@@ -31,7 +31,7 @@ The plugin contains no executables, hooks, scripts or API keys.
 ### From this marketplace (Claude Code)
 
 ```text
-claude plugin marketplace add <owner>/creative-studio-marketplace
+claude plugin marketplace add SalumuRamazani/creative-studio-marketplace
 claude plugin install creative-studio@creative-studio-marketplace
 ```
 

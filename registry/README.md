@@ -5,7 +5,7 @@
 The registry's `repository` field is optional. Once this repository is public, it can be added as:
 
 ```json
-"repository": { "url": "https://github.com/<owner>/creative-studio-marketplace", "source": "github" }
+"repository": { "url": "https://github.com/SalumuRamazani/creative-studio-marketplace", "source": "github" }
 ```
 
 Several MCP directories (for example mcp.directory and MCP Pub) ask for a GitHub repository URL, and this folder gives them one.
