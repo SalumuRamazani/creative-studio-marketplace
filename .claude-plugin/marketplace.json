@@ -1,0 +1,51 @@
+{
+  "name": "creative-studio-marketplace",
+  "description": "AI media studio plugin for Claude: images, video, voiceovers, music, editing, Characters, brand themes and film projects with Creative Studio",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Creative MCP Studio",
+    "email": "syvonramazani@gmail.com",
+    "url": "https://creativesagents.com"
+  },
+  "plugins": [
+    {
+      "name": "creative-studio",
+      "source": "./plugins/creative-studio",
+      "description": "Make and edit AI images, short videos, voiceovers, music and sound effects in Claude, with models such as Nano Banana 3, GPT Image 2.6, Seedance 2.5, Kling, Veo 3.1 and ElevenLabs. Product photos, ad creatives, social videos, talking avatars, lip sync, subtitles, background removal, upscaling, reusable Characters, brand themes and multi-shot film projects. After adding, open the plugin's Connectors tab and sign in to Creative Studio.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Creative MCP Studio"
+      },
+      "homepage": "https://creativesagents.com",
+      "license": "MIT",
+      "keywords": [
+        "ai-video-generator",
+        "video-generation",
+        "text-to-video",
+        "image-to-video",
+        "ai-image-generator",
+        "image-generation",
+        "image-editing",
+        "video-editing",
+        "ad-creatives",
+        "product-photography",
+        "product-videos",
+        "social-media-content",
+        "short-form-video",
+        "voiceover",
+        "text-to-speech",
+        "music-generation",
+        "sound-effects",
+        "transcription",
+        "subtitles",
+        "lip-sync",
+        "talking-avatar",
+        "consistent-characters",
+        "brand-themes",
+        "film-production",
+        "creative-studio"
+      ],
+      "category": "creative"
+    }
+  ]
+}
