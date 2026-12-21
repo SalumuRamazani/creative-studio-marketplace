@@ -1,0 +1,50 @@
+{
+  "name": "creative-studio",
+  "version": "1.0.0",
+  "description": "AI media studio — generate and edit images, short videos, voiceovers, music and sound effects; manage reusable Characters, brand themes, templates and multi-shot film projects.",
+  "author": {
+    "name": "Creative MCP Studio",
+    "email": "syvonramazani@gmail.com",
+    "url": "https://creativesagents.com"
+  },
+  "homepage": "https://creativesagents.com",
+  "repository": "https://github.com/SalumuRamazani/creative-studio-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "creative-studio",
+    "ai-video-generator",
+    "ai-image-generator",
+    "image-generation",
+    "video-generation",
+    "voiceover",
+    "music-generation",
+    "video-editing",
+    "consistent-characters",
+    "brand-themes",
+    "film-production",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Creative Studio: AI Video & Image",
+    "shortDescription": "Create AI images, videos, voiceovers and music",
+    "longDescription": "Make and edit AI images, short videos, voiceovers, music and sound effects with models such as Nano Banana 3, GPT Image 2.6, Seedance 2.5, Kling, Veo 3.1 and ElevenLabs. Product photos, ad creatives, social videos, talking avatars, lip sync, subtitles, background removal, upscaling, reusable Characters, brand themes and multi-shot film projects.",
+    "developerName": "Creative MCP Studio",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://creativesagents.com",
+    "privacyPolicyURL": "https://creativesagents.com/privacy",
+    "termsOfServiceURL": "https://creativesagents.com/terms",
+    "defaultPrompt": [
+      "Make a square product photo of a cold brew bottle on a sunny marble counter.",
+      "Turn this product photo into an 8-second vertical video ad.",
+      "Record this script as a warm voiceover and add it to my video."
+    ],
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}

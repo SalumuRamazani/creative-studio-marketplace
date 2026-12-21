@@ -1,0 +1,20 @@
+{
+  "name": "creative-studio-marketplace",
+  "interface": {
+    "displayName": "Creative Studio"
+  },
+  "plugins": [
+    {
+      "name": "creative-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/creative-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "creative-studio-marketplace",
+  "owner": {
+    "name": "Creative MCP Studio",
+    "email": "syvonramazani@gmail.com"
+  },
+  "metadata": {
+    "description": "Creative Studio plugins for Cursor and Grok Bot — AI images, video, voiceovers, music, editing, Characters, brand themes and film projects."
+  },
+  "plugins": [
+    {
+      "name": "creative-studio",
+      "source": "plugins/creative-studio",
+      "description": "Generate and edit AI images, short videos, voiceovers, music and sound effects, manage Characters, brand themes, templates and multi-shot film projects with Creative Studio."
+    }
+  ]
+}
