@@ -1,0 +1,6 @@
+.git
+node_modules
+glama-mcp/node_modules
+.agents
+*.zip
+*.png
