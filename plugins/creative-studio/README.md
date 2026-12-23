@@ -71,6 +71,6 @@ Requests to the server can include the prompts, uploaded or referenced media, br
 
 - Privacy policy: https://creativesagents.com/privacy
 - Terms of service: https://creativesagents.com/terms
-- Support: https://creativesagents.com/support or syvonramazani@gmail.com
+- Support: https://creativesagents.com/support or support@creativesagents.com
 
 MIT License. See [LICENSE](./LICENSE).
