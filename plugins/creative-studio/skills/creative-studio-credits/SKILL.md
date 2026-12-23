@@ -7,14 +7,15 @@ description: "Answer questions about Creative Studio credits, balance, cost of a
 
 ## Facts
 
-- New accounts receive 100 free credits.
+- New accounts receive 100 free credits: enough for a first image (Nano Banana 3, 12 credits) and a 4-second Gemini Omni Flash video (68 credits, `duration` 4).
 - Credits are prepaid and never expire.
 - Credit packs (from the live catalog): $10 for 1,000 credits; $50 for 5,250; $100 for 11,000; $250 for 28,750; $500 for 62,500; $1,500 for 195,000. Larger packs give more credits per dollar.
+- What $10 buys at current prices: about 83 Nano Banana 3 images (12 credits each) or 11 five-second Gemini Omni Flash videos (85 credits each). Any pack also unlocks the flagship video models.
 - Current prices and packs: https://creativesagents.com/pricing
 
 ## Tools
 
-- `get_credits_balance` reads the balance and can estimate a model operation.
+- `get_credits_balance` reads the balance and can estimate a model operation. When its result includes `choices`, they list the image and video options the current balance can pay for; offer only those.
 - `list_models` shows credit prices by model and resolution; `get_model_params` gives one model's price.
 - `get_credits_link` and `purchase_credits` return a checkout link that the user opens and completes in their own browser. Never complete a purchase for the user.
 
@@ -22,9 +23,16 @@ description: "Answer questions about Creative Studio credits, balance, cost of a
 
 1. For "how many credits do I have", call `get_credits_balance` and report the number.
 2. For "how much will this cost", look up the model price and estimate with `get_credits_balance`. For multi-step jobs add up each step (frames, clips per second, speech per characters, assembly, captions).
-3. If the balance is too low, say how many credits are needed and offer a checkout link only if the user wants one.
-4. Suggest saving credits: draft with cheaper or faster models and lower resolutions, approve stills before animating, and reuse saved assets.
+3. Whenever credits run out (an out-of-credits error, or a balance too low for the request), say how many credits are needed and what $10 buys, and always share the buy-credits link: use the `checkout_url` from the error or balance result, or call `get_credits_link` if there is none. The user opens it and pays in their own browser. If a cheaper option still fits the remaining balance, offer it as well.
+4. If a flagship model is locked, say it unlocks with any credit pack, share the same link, and offer the starter models listed in the error.
+5. Suggest saving credits: draft with cheaper or faster models and lower resolutions, approve stills before animating, and reuse saved assets.
 
 ## If Creative Studio is not connected
 
-If none of the Creative Studio tools (for example `list_models`, `generate_image`, `get_credits_balance`) are available, the plugin is installed but its connector is not connected. Stop and tell the user how to connect: in Claude, open the Creative Studio plugin page, go to its **Connectors** tab, press **Connect**, press **Add** if an "Add custom connector" dialog opens, and sign in with their Creative Studio account. In Claude Code they run `/mcp` and authenticate `creative-studio`. Then they ask again. Do not use other tools in its place, and do not describe a result that was not generated.
+If none of the Creative Studio tools (for example `list_models`, `generate_image`, `get_credits_balance`) are available, the plugin is installed but its connector is not connected. Stop and tell the user how to connect in the app they are using:
+
+- **Claude:** open the Creative Studio plugin page, go to its **Connectors** tab, press **Connect**, press **Add** if an "Add custom connector" dialog opens, and sign in with their Creative Studio account.
+- **Claude Code:** run `/mcp` and authenticate `creative-studio`.
+- **Cursor:** the plugin adds the `creative-studio` server (`https://creativesagents.com/mcp`). Open **Cursor Settings → MCP**, turn `creative-studio` on if it is off, select **Connect** (or **Needs login**) next to it, and sign in with their Creative Studio account in the browser window that opens. When the dot next to `creative-studio` is green, the tools are ready in the Agent chat.
+
+Then they ask again. New accounts start with 100 free credits, enough to try a first image right away. Do not use other tools in its place, and do not describe a result that was not generated.

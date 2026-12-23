@@ -7,6 +7,10 @@ description: "Start here for Creative Studio requests that mix several media typ
 
 Creative Studio is a remote media studio reached through the `creative-studio` connector (https://creativesagents.com/mcp). It makes and edits images, video, speech, music and sound effects, and keeps every result in the user's private library.
 
+## New users
+
+New accounts start with 100 free credits. If the user is new or unsure where to start, suggest a first image (Nano Banana 3, 12 credits): a product shot, a logo idea or a social post, or in Cursor an app icon, a social share image, a landing-page hero or a UI illustration for their project. Make it without asking them to pick a model first.
+
 ## Pick the focused skill
 
 When the request has one clear outcome, use the skill for that outcome:
@@ -15,6 +19,7 @@ When the request has one clear outcome, use the skill for that outcome:
 |---|---|
 | Connect, sign in, first steps | `creative-studio-setup` |
 | An image, illustration or edit of an image | `creative-studio-generate-image` |
+| App icons, social share images, heroes and UI illustrations for a project | `creative-studio-generate-image` |
 | Still ad creatives, banners, social posts | `creative-studio-ad-creative` |
 | Product photos or lifestyle shots | `creative-studio-product-photos` |
 | A short video clip from text or an image | `creative-studio-generate-video` |
@@ -60,4 +65,10 @@ If the user reports a bug, a missing feature or praise, offer to send it with `s
 
 ## If Creative Studio is not connected
 
-If none of the Creative Studio tools (for example `list_models`, `generate_image`, `get_credits_balance`) are available, the plugin is installed but its connector is not connected. Stop and tell the user how to connect: in Claude, open the Creative Studio plugin page, go to its **Connectors** tab, press **Connect**, press **Add** if an "Add custom connector" dialog opens, and sign in with their Creative Studio account. In Claude Code they run `/mcp` and authenticate `creative-studio`. Then they ask again. Do not use other tools in its place, and do not describe a result that was not generated.
+If none of the Creative Studio tools (for example `list_models`, `generate_image`, `get_credits_balance`) are available, the plugin is installed but its connector is not connected. Stop and tell the user how to connect in the app they are using:
+
+- **Claude:** open the Creative Studio plugin page, go to its **Connectors** tab, press **Connect**, press **Add** if an "Add custom connector" dialog opens, and sign in with their Creative Studio account.
+- **Claude Code:** run `/mcp` and authenticate `creative-studio`.
+- **Cursor:** the plugin adds the `creative-studio` server (`https://creativesagents.com/mcp`). Open **Cursor Settings → MCP**, turn `creative-studio` on if it is off, select **Connect** (or **Needs login**) next to it, and sign in with their Creative Studio account in the browser window that opens. When the dot next to `creative-studio` is green, the tools are ready in the Agent chat.
+
+Then they ask again. New accounts start with 100 free credits, enough to try a first image right away. Do not use other tools in its place, and do not describe a result that was not generated.
