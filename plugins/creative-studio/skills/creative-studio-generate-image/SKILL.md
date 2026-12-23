@@ -16,8 +16,8 @@ description: "Create an image from a description, edit or restyle an existing im
 5. **Write the prompt.** Describe the subject, composition, camera or framing, light, palette and style. Put any required words in quotes and keep them short.
 6. **Set the format.** Choose the aspect ratio for where the image will be used and the resolution the user needs. Higher resolutions cost more.
 7. **Generate** with `generate_image` (1 to 4 images). For edits, provide the reference image URLs.
-8. **Check** the result with `load_image`: subject, text spelling, hands and faces, and brand fit. Offer one targeted revision rather than starting over.
-9. **Deliver** the asset links and say what was made.
+8. **Check** the preview that comes back with the result: subject, text spelling, hands and faces, and brand fit. Use `load_image` only when a closer look is needed. Offer one targeted revision rather than starting over.
+9. **Deliver** the asset links and say what was made. If this is the user's first image and the remaining credits cover it, end by offering to turn it into a 4-second video: `generate_video` with Gemini Omni Flash, `duration` 4 and this image as `image_url` (68 credits). A yes is enough to go ahead.
 
 ## Tips
 

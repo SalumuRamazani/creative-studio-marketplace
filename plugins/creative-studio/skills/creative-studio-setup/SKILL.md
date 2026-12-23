@@ -8,7 +8,7 @@ description: "Help a user connect, sign in to, or get started with the Creative 
 ## Check the connection
 
 1. Call `get_credits_balance`. If it returns a balance, the connector works. Tell the user their balance and that new accounts start with 100 free credits, enough for a first image (Nano Banana 3, 12 credits) and a short video.
-2. Suggest a first image right away, using one of the ideas under **First things to try** that fits what the user is working on. When they say yes, make it with `generate_image` and the default model; there is no need to pick a model first.
+2. Suggest a first image right away, using one of the ideas under **First things to try** that fits what the user is working on. When they say yes, make it with `generate_image` and the default model; there is no need to pick a model first. After showing it, offer to turn it into a 4-second video (68 credits), which the free credits still cover.
 3. If the call fails with an authentication error, or no Creative Studio tools are listed, follow the connection steps below.
 
 ## Connect in Claude (web, desktop, mobile)
@@ -48,7 +48,7 @@ Avoid having the same server connected twice (once through the plugin and once a
 ## First things to try
 
 - "Make a square product photo of a cold brew bottle on a sunny marble counter."
-- "Turn this product photo into an 8-second vertical video ad."
+- "Turn this product photo into a 4-second vertical video ad."
 - "Record this script as a warm voiceover and add it to my video."
 
 In Cursor, for the project the user is building (see `creative-studio-generate-image` for sizes and how to save files into the repo):

@@ -9,7 +9,7 @@ description: "Make still ad creatives for Meta, Instagram, TikTok, LinkedIn or d
 
 ## Steps
 
-1. **Take the brief.** Product or offer, audience, main benefit, call to action, placements, number of variants, and any claims or wording that must or must not be used. Do not invent discounts, prices, reviews or claims.
+1. **Take the brief.** Product or offer, audience, main benefit, call to action, placements, number of variants, and any claims or wording that must or must not be used. Do not invent discounts, prices, reviews or claims. If the product or offer is clear, do not wait for the rest: make one ad with sensible assumptions, say what you assumed, and refine from there.
 2. **Gather assets.** Product photos, logo and brand colours. Use `search_assets` for earlier files, `upload_asset` or `import_media` for new ones. Load the brand theme with `get_theme` if one exists.
 3. **Plan the set.** Propose the angles (benefit, problem and solution, social proof only if the user supplied it, offer) and the copy for each. Get the user's go-ahead before generating a large set.
 4. **Make the visuals.** Use `generate_image` with the product photo as a reference so the product stays accurate. Leave clean space for text. Models that render text well (for example Nano Banana 3, GPT Image 2.6, Ideogram 4.5) can put short headlines in the image.

@@ -9,8 +9,8 @@ description: "Produce a short-form social video or product video with Creative S
 
 ## Steps
 
-1. **Brief.** Product or topic, goal, audience, platform, length (often 6 to 30 seconds), tone, call to action, and available photos or clips.
-2. **Plan the shots.** Write a shot list: hook in the first 1 to 2 seconds, 2 to 5 shots, closing call to action. Include the voiceover script if there is one. Share the plan and a cost estimate before generating.
+1. **Brief.** Product or topic, goal, audience, platform, length (often 6 to 30 seconds), tone, call to action, and available photos or clips. Work from what the user gave and state your assumptions; ask only when the product or topic itself is missing.
+2. **Plan the shots.** Write a shot list: hook in the first 1 to 2 seconds, 2 to 5 shots, closing call to action. Include the voiceover script if there is one. Share the plan and a cost estimate before generating. If the balance does not cover the whole video (a new account's 100 free credits do not), do not stop at the estimate: offer the opening shot now, one key frame (12 credits) animated for 4 seconds with Gemini Omni Flash (68 credits), and share the buy-credits link for the full version.
 3. **Key frames.** Make or collect a still for each shot with `generate_image`, reusing the product photo, a Character or the brand theme for consistency. Get approval on frames.
 4. **Animate** each frame with `generate_video` (image-to-video). Poll each `job_id` with `check_job`.
 5. **Voice.** Record the script with `generate_speech`, or use a Character's saved voice. Clean noisy recordings with `isolate_audio` (clips must be at least 4.6 seconds).

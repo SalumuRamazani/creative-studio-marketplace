@@ -49,7 +49,7 @@ Press **Add**, then **Connect**, and sign in. This gives the tools without the s
 ## Example prompts
 
 - "Make a square product photo of a cold brew bottle on a sunny marble counter."
-- "Turn this product photo into an 8-second vertical video ad."
+- "Turn this product photo into a 4-second vertical video ad."
 - "Record this script as a warm voiceover and add it to my video."
 
 ## Authentication and credits

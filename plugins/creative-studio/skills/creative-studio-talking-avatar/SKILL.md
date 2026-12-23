@@ -9,18 +9,18 @@ description: "Make a talking presenter or avatar from a still image and a voice 
 
 1. Get the portrait or character image and the script or audio.
 2. If there is no audio, record the script with `generate_speech` (or a Character's saved voice).
-3. Run `animate_avatar` in talking mode with the image and the speech track. HeyGen Avatar 6 is the default; Avatar IV and MiniMax H3 Max Lip-Sync are alternatives. It is billed per second of audio.
+3. Run `animate_avatar` in talking mode with the image and the speech track. HeyGen Avatar 6 Turbo is the default (10 credits per second); HeyGen Avatar 6, Avatar IV and MiniMax H3 Max Lip-Sync are alternatives. It is billed per second of audio. On the 100 free credits keep the script under about 7 seconds: the speech costs 20 credits and the avatar up to 70.
 4. Poll `check_job`, check the result, and deliver.
 
 ## Motion transfer
 
-`animate_avatar` can also drive a still image with the motion of a driving video (Kling 3 Motion Control or DreamActor v2). Use only footage and likenesses the user has the right to use.
+`animate_avatar` can also drive a still image with the motion of a driving video. DreamActor v2 works on free credits; Kling 3 Motion Control is a flagship model that needs a credit pack. Use only footage and likenesses the user has the right to use.
 
 ## Lip sync an existing video
 
 1. Get the video and the new speech track.
-2. Check lengths. HeyGen lip-sync models need audio and video lengths within 20% (or 2 seconds) of each other; mismatches are rejected before credits are charged. Trim the longer input with `trim_video`, or adjust the script, so they match. Sync 3 is the default model.
-3. Run `lip_sync`. It is billed per second of the longer input; failed runs are refunded.
+2. Pick a model. HeyGen Lip-Sync (Speed) is the default (10 credits per second) and works on free credits, as does PixVerse; Sync 3 is a flagship model that needs a credit pack. Lengths do not have to match: for HeyGen and PixVerse the video is looped or trimmed to the speech first (2 credits per step), and Sync 3 loops a shorter video itself.
+3. Run `lip_sync`. HeyGen and PixVerse are billed per second of speech, Sync 3 per second of the longer input; failed runs are refunded.
 4. Poll `check_job`, check mouth movement and audio, and deliver.
 
 Only animate real people with their consent.

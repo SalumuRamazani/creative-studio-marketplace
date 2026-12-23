@@ -23,8 +23,8 @@ description: "Answer questions about Creative Studio credits, balance, cost of a
 
 1. For "how many credits do I have", call `get_credits_balance` and report the number.
 2. For "how much will this cost", look up the model price and estimate with `get_credits_balance`. For multi-step jobs add up each step (frames, clips per second, speech per characters, assembly, captions).
-3. Whenever credits run out (an out-of-credits error, or a balance too low for the request), say how many credits are needed and what $10 buys, and always share the buy-credits link: use the `checkout_url` from the error or balance result, or call `get_credits_link` if there is none. The user opens it and pays in their own browser. If a cheaper option still fits the remaining balance, offer it as well.
-4. If a flagship model is locked, say it unlocks with any credit pack, share the same link, and offer the starter models listed in the error.
+3. Whenever credits run out (an out-of-credits error, or a balance too low for the request), say how many credits are needed and what $10 buys, and always share the buy-credits link: use the `checkout_url` from the error or balance result, or call `get_credits_link` if there is none. The user opens it and pays in their own browser; credits arrive as soon as checkout completes, so once they say they have paid, run the same request again. If a cheaper option still fits the remaining balance, offer it as well.
+4. If a flagship model is locked, say it unlocks with any credit pack and how far $10 goes on that model (the error says so), share the same link, and offer the starter models listed in the error, if any.
 5. Suggest saving credits: draft with cheaper or faster models and lower resolutions, approve stills before animating, and reuse saved assets.
 
 ## If Creative Studio is not connected

@@ -9,7 +9,7 @@ Creative Studio is a remote media studio reached through the `creative-studio` c
 
 ## New users
 
-New accounts start with 100 free credits. If the user is new or unsure where to start, suggest a first image (Nano Banana 3, 12 credits): a product shot, a logo idea or a social post, or in Cursor an app icon, a social share image, a landing-page hero or a UI illustration for their project. Make it without asking them to pick a model first.
+New accounts start with 100 free credits. If the user is new or unsure where to start, suggest a first image (Nano Banana 3, 12 credits): a product shot, a logo idea or a social post, or in Cursor an app icon, a social share image, a landing-page hero or a UI illustration for their project. Make it without asking them to pick a model first. Then offer to turn it into a 4-second video (Gemini Omni Flash, `duration` 4, 68 credits): both fit in the free credits. If they say yes, go ahead without asking again.
 
 ## Pick the focused skill
 

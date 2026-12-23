@@ -10,7 +10,7 @@ description: "Create product photos with Creative Studio: studio shots, lifestyl
 ## Steps
 
 1. **Get the product.** Ask for a product photo if none was provided; a real photo keeps the product accurate. Save it with `upload_asset` or `import_media` if needed.
-2. **Clarify the shots.** Listing packshot on white, lifestyle scene, seasonal theme, flat lay, detail close-up, or background swap. Ask about aspect ratio and how many images.
+2. **Clarify the shots.** Listing packshot on white, lifestyle scene, seasonal theme, flat lay, detail close-up, or background swap. If the user did not say, make one square image that fits the request first, then offer other ratios, scenes or more variants.
 3. **Choose the model.** Use an editing-capable model with reference support, such as the default Nano Banana 3, GPT Image 2.6 or Seedream 5.5. Check `get_model_params` for reference limits.
 4. **Prompt for fidelity.** Say to keep the product unchanged, then describe the surface, background, props, light and camera angle.
 5. **Generate** with `generate_image`, passing the product photo as a reference. Make up to 4 variants per call.
