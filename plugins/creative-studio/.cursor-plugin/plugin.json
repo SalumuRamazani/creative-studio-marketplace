@@ -33,6 +33,6 @@
     "branding",
     "mcp"
   ],
-  "skills": "./skills/",
+  "skills": "./skills-grokbot/",
   "mcpServers": "./mcp.json"
 }
