@@ -50,7 +50,7 @@ In Cursor or Grok Bot, for the project the user is building (see `creative-studi
 
 ## Account
 
-Sign-in uses OAuth through the user's Creative Studio account. No provider API keys are needed. For the balance, saved card and buying credits, see `creative-studio-credits`.
+Sign-in uses OAuth through the user's Creative Studio account. No provider API keys are needed. For the balance, account details and buying credits, see `creative-studio-credits`.
 
 ## If Creative Studio is not connected
 

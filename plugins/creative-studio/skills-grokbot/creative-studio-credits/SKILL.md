@@ -16,20 +16,19 @@ description: "Answer questions about Creative Studio credits, balance, account, 
 ## Tools
 
 - `get_credits_balance` reads the balance and can estimate a model operation. When its result includes `choices`, they list the image and video options the current balance can pay for; offer only those.
-- `manage_account` gives a read-only account overview: signed-in email, balance, whether flagship models are unlocked, recent generations and credit changes, credits bought so far, the saved card if there is one, and a personal `credits_page_url`. It does not start a checkout.
+- `manage_account` gives a read-only account overview: signed-in email, balance, whether flagship models are unlocked, recent generations and credit changes, credits bought so far, the saved card's brand and last four digits if there is one (information only), and a personal `credits_page_url`. It does not start a checkout.
 - `list_models` shows credit prices by model and resolution; `get_model_params` gives one model's price.
-- `get_credits_link` and `purchase_credits` return the balance, the packs, a personal `credits_page_url` (`https://creativesagents.com/credits/<token>`: no sign-in, valid for 24 hours, and the user can switch packs there), `checkout_url` (Whop's hosted checkout) as a fallback, and `saved_card` when a card is on file.
-- `buy_credits_with_saved_card` is the 1-click top-up behind **Pay with saved card**. It charges real money, so it runs only when the user presses that Pay button or explicitly agrees to that exact pack, price and card.
+- `get_credits_link` and `purchase_credits` return the balance, the packs, a personal `credits_page_url` (`https://creativesagents.com/credits/<token>`: no sign-in, valid for 24 hours, and the user can switch packs there) and `checkout_url` (Whop's hosted checkout) as a fallback. Neither one takes a payment.
 
-Never charge a saved card on your own, and never complete a payment for the user.
+No tool can charge a saved card. The user always pays in their own browser, on Whop's checkout or on their credits page. Never complete a payment for the user, and never press a pay button for them.
 
 ## Steps
 
 1. For "how many credits do I have", call `get_credits_balance` and report the number. For questions about the account, past purchases, recent charges or the saved card, call `manage_account`.
 2. For "how much will this cost", look up the model price and estimate with `get_credits_balance`. For multi-step jobs add up each step (frames, clips per second, speech per characters, assembly, captions).
 3. Whenever credits run out (an out-of-credits error, or a balance too low for the request), say how many credits are needed and what $10 buys, and always share the buy-credits link: the personal `credits_page_url` from the error or balance result, else its `checkout_url`, or call `get_credits_link` if there is neither. If a cheaper option still fits the remaining balance, offer it as well.
-4. Explain how to pay. Pressing **Buy** on the credits card in chat goes straight to Whop's secure checkout (Apple Pay, Google Pay or card) with no Creative Studio login. After paying, the user lands back on their personal credits page, still without signing in, which shows "Payment received" and then the credits added. Once they say they have paid, run the same request again.
-5. If a card is on file, say they can top up again in 1 click: pick a pack and press **Pay with saved card** on the credits card or on their credits page.
+4. Explain how to pay. Pressing **Buy** on the credits card in chat opens Whop's secure checkout for the chosen pack (Apple Pay, Google Pay or card) with no Creative Studio login. If a checkout cannot be made, it opens their personal credits page instead. After paying, the user lands back on their personal credits page, still without signing in, which shows "Payment received" and then the credits added. Once they say they have paid, run the same request again.
+5. If a card is on file (`manage_account` shows it, and the `get_credits_link` reply may mention it), say they can top up in one click on their credits page. Share the `credits_page_url`: they open it, pick a pack and press the button that names their card, such as **Pay $10 with Visa •••• 1234**. This works only on that page, not in the chat.
 6. If a flagship model is locked, say it unlocks with any credit pack and how far $10 goes on that model (the error says so), share the same link, and offer the starter models listed in the error, if any.
 7. Suggest saving credits: draft with cheaper or faster models and lower resolutions, approve stills before animating, and reuse saved assets.
 
