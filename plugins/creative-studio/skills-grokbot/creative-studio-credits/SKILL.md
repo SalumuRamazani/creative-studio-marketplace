@@ -24,7 +24,7 @@ No tool can charge a saved card. The user always pays in their own browser, on W
 
 ## Steps
 
-1. For "how many credits do I have", call `get_credits_balance` and report the number. For questions about the account, past purchases, recent charges or the saved card, call `manage_account`.
+1. For "how many credits do I have", call `get_credits_balance` and report the number. If the result includes `first_run`, the user has not made anything yet: follow its `assistant_instruction`, so they leave with a next step and not only a number. For questions about the account, past purchases, recent charges or the saved card, call `manage_account`.
 2. For "how much will this cost", look up the model price and estimate with `get_credits_balance`. For multi-step jobs add up each step (frames, clips per second, speech per characters, assembly, captions).
 3. Whenever credits run out (an out-of-credits error, or a balance too low for the request), say how many credits are needed and what $10 buys, and always share the buy-credits link: the personal `credits_page_url` from the error or balance result, else its `checkout_url`, or call `get_credits_link` if there is neither. If a cheaper option still fits the remaining balance, offer it as well.
 4. Explain how to pay. Pressing **Buy** on the credits card in chat opens Whop's secure checkout for the chosen pack (Apple Pay, Google Pay or card) with no Creative Studio login. If a checkout cannot be made, it opens their personal credits page instead. After paying, the user lands back on their personal credits page, still without signing in, which shows "Payment received" and then the credits added. Once they say they have paid, run the same request again.

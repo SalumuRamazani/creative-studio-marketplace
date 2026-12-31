@@ -8,7 +8,7 @@ description: "Create music tracks, songs with lyrics, instrumentals, jingles, so
 ## Music
 
 1. **Brief.** Mood, genre, tempo, instruments, length, and whether there are vocals. Use the user's lyrics if given; otherwise offer to draft some and confirm.
-2. **Model.** Lyria 3.5 is the default. ElevenLabs Music 2.5 lets you set the length, MiniMax Music 3 works from your lyrics, and Mureka V9.5 makes songs with lyrics. Check `list_models` and `get_model_params`.
+2. **Model.** Use Lyria 3.5 (20 credits per track) unless the user names another. It chooses its own length and writes its own words, so do not pass `duration_seconds` or `lyrics` to it. For exact lyrics or a set length with singing, use MiniMax Music 3 (24 credits per started minute, needs lyrics). Mureka V9.5 costs 30 credits with lyrics or as an instrumental. Say the cost and get a yes before these two: Mureka V9.5 from a prompt alone (100 credits, all of the free credits) and ElevenLabs Music 2.5 (120 credits per started minute, more than the free credits).
 3. **Generate** with `generate_music`. It returns a `job_id` while rendering; poll `check_job`.
 4. **Deliver** the track link.
 

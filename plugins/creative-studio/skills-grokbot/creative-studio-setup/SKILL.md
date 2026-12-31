@@ -1,14 +1,19 @@
 ---
 name: creative-studio-setup
-description: "Help a user connect, sign in to, or get started with the Creative Studio plugin in Grok Bot or Cursor, check that the connector works, or fix a connection or sign-in problem."
+description: "Help a user connect, sign in to, try out or get started with the Creative Studio plugin in Grok Bot or Cursor, show what they can make with their free credits, check that the connector works, or fix a connection or sign-in problem."
 ---
 
 # Set up Creative Studio
 
 ## Check the connection
 
-1. Call `get_credits_balance`. If it returns a balance, the connector works. Tell the user their balance and that new accounts start with 100 free credits, enough for a first image (Nano Banana 3, 12 credits) and a short video.
-2. Suggest a first image right away, using one of the ideas under **First things to try** that fits what the user is working on. When they say yes, make it with `generate_image` and the default model; there is no need to pick a model first. After showing it, offer to turn it into a 4-second video (52 credits), which the free credits still cover.
+1. Call `get_credits_balance`. If it returns a balance, the connector works. Give the balance in one line, not the pack list.
+2. Take the user to a first result:
+   - **They already asked for something:** carry on with it now.
+   - **They asked to try or test Creative Studio, with no subject:** make one image for what they are working on with `generate_image` and the default model, and say it cost 12 credits.
+   - **They only asked whether it works, or about credits:** do not spend credits. Offer three numbered ideas written for what they are working on, with costs: an image (12 credits), a short song (20) or a short voiceover (20). If the result has `first_run`, use its ideas and prices. When they pick one, start it without asking again.
+
+   After a first image, offer to turn it into a 4-second video (52 credits). Offer the ideas once per conversation, and skip them for users who have already made something.
 3. If the call fails with an authentication error, or no Creative Studio tools are listed, follow the connection steps below.
 
 ## Connect in Grok Bot
