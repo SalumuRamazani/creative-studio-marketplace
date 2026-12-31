@@ -1,6 +1,6 @@
 ---
 name: creative-studio-edit-media
-description: "Edit existing images or videos with Creative Studio: trim or cut clips, resize or reframe for another platform, merge clips, add or replace audio, remove backgrounds, upscale, or extract frames and thumbnails. Use when the user wants background removal for an image or video, a transparent PNG, an image upscaler or video upscaler, or a clip resized for TikTok, Reels, Shorts or YouTube."
+description: "Edit existing images or videos with Creative Studio: trim or cut clips, resize or reframe for another platform, merge clips, add audio, remove backgrounds, upscale, or extract frames and thumbnails. Use when the user wants background removal for an image or video, a transparent PNG, an image upscaler or video upscaler, or a clip resized for TikTok, Reels, Shorts or YouTube."
 ---
 
 # Edit media

@@ -5,13 +5,13 @@
     "email": "support@creativesagents.com"
   },
   "metadata": {
-    "description": "Creative Studio plugins for Cursor and Grok Bot: AI video, AI images, voiceovers, music and editing with models such as Kling 4.5, Seedance 2.6, Veo 3.1 Fast, Nano Banana 3, GPT Image 2.6 and ElevenLabs v4. Text to speech, lip sync, talking avatars, UGC ads, transcription, subtitles, Characters, brand themes and film projects."
+    "description": "Generate and edit AI videos, images, voiceovers and music in chat. Animate a photo, turn text to speech, lip sync a video, make talking avatars, UGC ads and product photos, transcribe audio, and add captions, dubbing or sound effects. Models include Kling, Seedance, Veo, Nano Banana, GPT Image, Hailuo, FLUX and ElevenLabs. Save reusable Characters and brand themes."
   },
   "plugins": [
     {
       "name": "creative-studio",
       "source": "plugins/creative-studio",
-      "description": "Create and edit AI video, AI images, voiceovers and music in Grok Bot and Cursor. Models include Kling 4.5, Seedance 2.6, Veo 3.1 Fast, Nano Banana 3, GPT Image 2.6, MiniMax H3, Hailuo 2.3, HappyHorse 1.1, Wan 3.0, Seedream 5.5, FLUX 2 Pro and ElevenLabs v4. Use it for image to video, text to speech, lip sync, talking avatars, UGC ads, ad creatives, product photos, transcription, subtitles, captions, dubbing, sound effects, background removal and upscaling, with reusable Characters and brand themes."
+      "description": "Generate and edit AI videos, images, voiceovers and music in chat. Animate a photo, turn text to speech, lip sync a video, make talking avatars, UGC ads and product photos, transcribe audio, and add captions, dubbing or sound effects. Models include Kling, Seedance, Veo, Nano Banana, GPT Image, Hailuo, FLUX and ElevenLabs. Save reusable Characters and brand themes."
     }
   ]
 }
