@@ -1,6 +1,6 @@
 ---
 name: creative-studio-generate-image
-description: "Create an image from a description, edit or restyle an existing image, make variations, or compare image models with Creative Studio. Use for illustrations, photos, artwork, concept images and image edits that are not specifically ads or product shoots, including app icons, social share (Open Graph) images, landing-page heroes and UI illustrations for a project in Cursor or Grok Bot."
+description: "Create an AI image from text, edit or restyle an image, make variations, or compare image models with Creative Studio. Use when the user wants an illustration, photo, artwork, app icon, Open Graph image, landing-page hero or UI illustration (not an ad or product shoot), or names an image model: Nano Banana 3, Nano Banana Pro, GPT Image 2.6, Seedream 5.5, FLUX 2 Pro, Ideogram 4.5, Recraft V4.1, Muse Image 2 or Grok Imagine."
 ---
 
 # Generate and edit images

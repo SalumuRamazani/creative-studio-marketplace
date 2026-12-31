@@ -1,6 +1,6 @@
 ---
 name: creative-studio-short-video
-description: "Produce a short-form social video or product video with Creative Studio for TikTok, Instagram Reels, YouTube Shorts or ads: several shots, voiceover, music, sound effects and burned-in captions assembled into one vertical or square video. Use for reels, ads and product showcases."
+description: "Produce a short-form social or product video with Creative Studio: several shots, voiceover, music, sound effects and burned-in captions assembled into one vertical or square video. Use when the user wants TikTok ads, UGC ads, video ads, Instagram Reels, YouTube Shorts or product showcases, with shots from models such as Kling 4, Seedance 2.6, Veo 3.1 Fast and Gemini Omni Flash."
 ---
 
 # Short-form and product videos

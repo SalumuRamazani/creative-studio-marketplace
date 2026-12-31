@@ -1,6 +1,6 @@
 ---
 name: creative-studio-generate-video
-description: "Generate a short video clip with Creative Studio from a text description, animate a still image, or make a clip between a first and last frame. Use for single shots, animated photos, b-roll and motion tests."
+description: "Generate a short AI video clip with Creative Studio: text to video, image to video (animate a still image or photo), or a clip between a first and last frame. Use when the user wants an AI video, b-roll, an animated photo or a motion test, or names a video model: Kling 4.5 Preview, Kling 4, Seedance 2.6, Veo 3.1 Fast, Wan 3.0, MiniMax H3, Hailuo 2.3, HappyHorse 1.1, PixVerse V7, LTX 2.3 Fast, Muse Video 2 or Gemini Omni Flash."
 ---
 
 # Generate video clips

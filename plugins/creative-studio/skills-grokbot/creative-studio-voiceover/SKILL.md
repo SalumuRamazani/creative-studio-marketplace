@@ -1,6 +1,6 @@
 ---
 name: creative-studio-voiceover
-description: "Record a voiceover or narration from a script, choose a voice, use a Character's saved or cloned voice, clean up a noisy recording, or transcribe audio or video with Creative Studio."
+description: "Turn text to speech with Creative Studio: AI voiceover or narration from a script, with a stock voice or a Character's saved or cloned voice. Also cleans up noisy recordings and transcribes audio or video. Use when the user wants text to speech, speech generation, an AI voice, voice cloning with consent, transcription or dubbing. Models: ElevenLabs v4, MiniMax Speech 2.8 HD, Gemini 3.8 Flash TTS, xAI TTS, ElevenLabs Scribe, ElevenLabs Dubbing."
 ---
 
 # Voiceovers and audio

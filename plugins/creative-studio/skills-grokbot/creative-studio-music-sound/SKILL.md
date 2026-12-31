@@ -1,6 +1,6 @@
 ---
 name: creative-studio-music-sound
-description: "Create music tracks, songs with lyrics, instrumentals, jingles, sound effects, Foley, ambience or loops with Creative Studio, or add a soundtrack to a video."
+description: "Create AI music, songs with lyrics, instrumentals, jingles, sound effects, Foley, ambience or loops with Creative Studio, or add a soundtrack to a video. Use when the user wants a music generator, background music, a theme song or sound effects, or names Lyria 3.5, ElevenLabs Music 2.5, MiniMax Music 3, Mureka V9.5, ElevenLabs Sound Effects v2 or Mirelo SFX 2.0."
 ---
 
 # Music and sound effects

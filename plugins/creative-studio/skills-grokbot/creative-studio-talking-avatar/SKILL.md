@@ -1,6 +1,6 @@
 ---
 name: creative-studio-talking-avatar
-description: "Make a talking presenter or avatar from a still image and a voice track, transfer motion from a driving video, or re-time a person's lip movements to new speech with Creative Studio. Use for spokesperson videos, talking-head clips and translated or dubbed talking videos."
+description: "Make a talking avatar from a photo and a voice track, lip sync a video to new speech, or transfer motion from a driving video with Creative Studio. Use when the user wants lip sync, a talking head, an AI presenter, UGC ads, UGC-style spokesperson videos or video translation. Models: HeyGen Avatar 6, MiniMax H3 Max Lip-Sync, Sync 3 Lip-Sync, PixVerse Lip-Sync, HeyGen Video Translate, Kling 3 Motion Control and DreamActor v2."
 ---
 
 # Talking avatars and lip sync

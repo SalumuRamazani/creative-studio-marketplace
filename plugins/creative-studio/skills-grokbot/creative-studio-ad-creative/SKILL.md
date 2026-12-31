@@ -1,6 +1,6 @@
 ---
 name: creative-studio-ad-creative
-description: "Make still ad creatives for Meta, Instagram, TikTok, LinkedIn or display with Creative Studio: product ads, promotional graphics, banners, social posts and sets of headline or format variations. Use for image ads and marketing graphics."
+description: "Make still ad creatives with Creative Studio: product ads, promotional graphics, banners, social posts and sets of headline or format variations. Use when the user wants image ads for Meta, Facebook, Instagram, TikTok, LinkedIn or display, UGC-style photo ads, or marketing graphics, made with models such as Nano Banana 3, GPT Image 2.6 and Ideogram 4.5. For video ads, use creative-studio-short-video."
 ---
 
 # Ad creatives

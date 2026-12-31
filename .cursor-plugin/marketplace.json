@@ -5,13 +5,13 @@
     "email": "support@creativesagents.com"
   },
   "metadata": {
-    "description": "Creative Studio plugins for Cursor and Grok Bot — AI images, video, voiceovers, music, editing, Characters, brand themes and film projects."
+    "description": "Creative Studio plugins for Cursor and Grok Bot: AI video, AI images, voiceovers, music and editing with models such as Kling 4.5, Seedance 2.6, Veo 3.1 Fast, Nano Banana 3, GPT Image 2.6 and ElevenLabs v4. Text to speech, lip sync, talking avatars, UGC ads, transcription, subtitles, Characters, brand themes and film projects."
   },
   "plugins": [
     {
       "name": "creative-studio",
       "source": "plugins/creative-studio",
-      "description": "Generate and edit AI images, short videos, voiceovers, music and sound effects, manage Characters, brand themes, templates and multi-shot film projects with Creative Studio."
+      "description": "Create and edit AI video, AI images, voiceovers and music in Grok Bot and Cursor. Models include Kling 4.5, Seedance 2.6, Veo 3.1 Fast, Nano Banana 3, GPT Image 2.6, MiniMax H3, Hailuo 2.3, HappyHorse 1.1, Wan 3.0, Seedream 5.5, FLUX 2 Pro and ElevenLabs v4. Use it for image to video, text to speech, lip sync, talking avatars, UGC ads, ad creatives, product photos, transcription, subtitles, captions, dubbing, sound effects, background removal and upscaling, with reusable Characters and brand themes."
     }
   ]
 }

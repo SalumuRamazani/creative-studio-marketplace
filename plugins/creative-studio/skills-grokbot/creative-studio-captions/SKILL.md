@@ -1,6 +1,6 @@
 ---
 name: creative-studio-captions
-description: "Add burned-in subtitles or captions to a video with Creative Studio, with word-by-word highlighting, or get a transcript of a video or audio file."
+description: "Add burned-in subtitles or captions to a video with Creative Studio, with word-by-word highlighting, or get a transcript of a video or audio file. Use when the user wants subtitles, captions for TikTok, Reels or Shorts, transcription or speech to text, including word timings and speaker labels with ElevenLabs Scribe."
 ---
 
 # Captions and subtitles
